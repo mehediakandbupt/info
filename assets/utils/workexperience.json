@@ -13,6 +13,34 @@
     {
       "id": "exp-001",
       "title": {
+        "en": "Postdoctoral Researcher",
+        "zh": "博士后研究员"
+      },
+      "company": {
+        "en": "School of Artificial Intelligence and Robotics, Hunan University",
+        "zh": "湖南大学人工智能与机器人学院"
+      },
+      "location": {
+        "en": "Changsha, China",
+        "zh": "中国 长沙"
+      },
+      "period": {
+        "en": "2026–2029",
+        "zh": "2026–2029"
+      },
+      "highlights": {
+        "en": [
+          "Conduct research on brain–computer interfaces (BCIs) for stroke rehabilitation."
+        ],
+        "zh": [
+          "开展面向脑卒中康复的脑机接口（BCI）研究。"
+        ]
+      },
+      "tech": ["Brain–Computer Interfaces", "Stroke Rehabilitation"]
+    },
+    {
+      "id": "exp-002",
+      "title": {
         "en": "Teaching Assistant",
         "zh": "助教"
       },
@@ -45,7 +73,7 @@
       "tech": ["Teaching", "Course Design", "Assessment", "Academic Support"]
     },
     {
-      "id": "exp-002",
+      "id": "exp-003",
       "title": {
         "en": "Junior Software Engineer",
         "zh": "初级软件工程师"
